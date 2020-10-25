@@ -1,1 +1,3 @@
-This will hold my javascript learning
+# Javascript Spec 
+- Understand "the DNA" of JS
+
